@@ -2,6 +2,8 @@
 
 A camera dashboard for identifying vegetables, pulses and rice varieties on a weighing platform. YOLOv10m detects the items, OpenCV draws the strongest detection, and the operator can save a result to Firebase Cloud Firestore. An optional serial link sends the prediction to an ESP controller.
 
+![The sorter dashboard detecting onions in the camera feed](docs/images/sorter-dashboard.jpg)
+
 ```mermaid
 flowchart LR
     C[USB camera] --> D[YOLOv10m]
