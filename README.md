@@ -4,13 +4,7 @@ A camera dashboard for identifying vegetables, pulses and rice varieties on a we
 
 ![The sorter dashboard detecting onions in the camera feed](docs/images/sorter-dashboard.jpg)
 
-```mermaid
-flowchart LR
-    C[USB camera] --> D[YOLOv10m]
-    D --> UI[OpenCV + Tkinter]
-    UI -->|Operator clicks Log detection| DB[(Cloud Firestore)]
-    UI -->|Label and confidence| ESP[ESP controller]
-```
+![Camera frames reach YOLOv10m and the dashboard. The operator can save predictions to Firestore.](docs/architecture.svg)
 
 ## Model results
 
