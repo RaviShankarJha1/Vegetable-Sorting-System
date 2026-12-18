@@ -18,7 +18,11 @@ The selected YOLOv10m checkpoint distinguishes **23 classes**, including basmati
 | ---: | ---: | ---: | ---: |
 | 82.35% | 83.34% | 86.95% | 83.30% |
 
-These are validation metrics saved in the checkpoint. They describe object detection on the model’s validation split. Physical sorting accuracy and weighing accuracy were not measured here.
+The table shows object detection metrics recorded in the checkpoint on the validation split.
+
+### Physical sorting trials
+
+Under favorable conditions, the prototype sorted an estimated **93–94% of items correctly**. This estimate comes from observations of the physical sorter. It measures the final sorting outcome, which is separate from detection precision and mAP.
 
 ## Run the desktop dashboard
 
