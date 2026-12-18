@@ -2,7 +2,7 @@
 
 **[Launch live demo ↗](https://ravishankarjha1.github.io/Vegetable-Sorting-System/)** — Try the sorting workflow with illustrative detections and a temporary local log.
 
-A camera dashboard for identifying vegetables, pulses and rice varieties on a weighing platform. YOLOv10m detects the items, OpenCV draws the strongest detection, and the operator can save a result to Firebase Cloud Firestore. An optional serial link sends the prediction to an ESP controller.
+I built this sorter for the kitchen at ISKCON Ravet, Pune. The camera dashboard identifies vegetables, pulses and rice varieties on a weighing platform. YOLOv10m detects the items, OpenCV draws the strongest detection, and the operator can save a result to Firebase Cloud Firestore. An optional serial link sends the prediction to an ESP controller.
 
 ![The sorter dashboard detecting onions in the camera feed](docs/images/sorter-dashboard.jpg)
 
