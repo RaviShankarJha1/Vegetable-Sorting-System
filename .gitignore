@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/dashboard.py
+!/train.py
+!/collect.py
+!/requirements.txt
+!/classes.txt

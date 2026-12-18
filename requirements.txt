@@ -1,0 +1,7 @@
+ultralytics==8.4.38
+opencv-python
+Pillow
+pyserial
+firebase-admin
+PyYAML
+icrawler
